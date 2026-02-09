@@ -1,0 +1,5 @@
+{
+  "name": "War3ToolTip  Image Slicer",
+  "description": "A specialized tool that slices square images into a 3x3 grid, removes the center piece, and rearranges the remaining 8 segments into a custom linear sequence (Left, Right, Top, Bottom, TL, TR, BL, BR).",
+  "requestFramePermissions": []
+}
